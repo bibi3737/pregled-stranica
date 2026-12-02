@@ -365,7 +365,7 @@ document.querySelectorAll('[data-to]').forEach(el=>cu.observe(el));
 const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Zagreb'})),d=String(n.getDay()),m=n.getHours()*60+n.getMinutes(),tm=x=>{const[a,b]=x.split(':');return a*60+ +b};
 const h=H[d],o=document.getElementById('open'),dot=document.getElementById('dot');
 document.querySelectorAll('#hrs tr').forEach(r=>{if(r.dataset.day===d)r.classList.add('today')});
-if(o){dot.classList.remove('nj');if(h&&m>=tm(h[0])&&m<tm(h[1])){o.textContent='Otvoreno sada · do '+h[1]}else{dot.classList.add('off');let k=0,nd;for(let i=0;i<8;i++){const dd=String((n.getDay()+i)%7),hh=H[dd];if(hh&&(i>0||m<tm(hh[0]))){nd=hh;k=i;break}}
+if(o&&Object.keys(H).length){dot.classList.remove('nj');if(h&&m>=tm(h[0])&&m<tm(h[1])){o.textContent='Otvoreno sada · do '+h[1]}else{dot.classList.add('off');let k=0,nd;for(let i=0;i<8;i++){const dd=String((n.getDay()+i)%7),hh=H[dd];if(hh&&(i>0||m<tm(hh[0]))){nd=hh;k=i;break}}
  const names=['u nedjelju','u ponedjeljak','u utorak','u srijedu','u četvrtak','u petak','u subotu'];o.textContent=nd?'Zatvoreno · otvaramo '+(k===0?'danas':k===1?'sutra':names[(n.getDay()+k)%7])+' u '+nd[0]:'Zatvoreno'}}
 /* hero flow field: reflection lines over the paint */
 const cv=document.getElementById('field');if(cv){const ctx=cv.getContext('2d');let W,Hh,P=[],vis=true,run=true;const col=getComputedStyle(root).getPropertyValue('--a').trim()||'#fff';
@@ -397,7 +397,7 @@ window.sendBook=function(ev){ev.preventDefault();const nm=document.getElementByI
  go('Dobar dan, javlja se '+nm+'. Molim termin za pregled auta'+(dd?' '+dd:'')+(doba?', '+doba:'')+'. Hvala!','Termin za pregled');return false};
 function go(msg,subj){if(MAIL)location.href='mailto:'+MAIL+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(msg);else window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank')}
 const bd=document.getElementById('bd');if(bd){const t=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Zagreb'})),z=x=>String(x).padStart(2,'0');bd.min=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate());
- bd.addEventListener('change',()=>{if(!bd.value)return;const dt=new Date(bd.value+'T12:00'),msg=document.getElementById('bmsg');if(!H[String(dt.getDay())]){bd.value='';msg.textContent='Taj dan je radionica zatvorena. Odaberite radni dan.';msg.style.color='var(--bad)'}else{msg.textContent=BMSG;msg.style.color=''}})}
+ bd.addEventListener('change',()=>{if(!bd.value||!Object.keys(H).length)return;const dt=new Date(bd.value+'T12:00'),msg=document.getElementById('bmsg');if(!H[String(dt.getDay())]){bd.value='';msg.textContent='Taj dan je radionica zatvorena. Odaberite radni dan.';msg.style.color='var(--bad)'}else{msg.textContent=BMSG;msg.style.color=''}})}
 const rg=document.getElementById('bar'),bb=document.getElementById('bab'),bh=document.getElementById('bah');if(rg)rg.addEventListener('input',()=>{bb.style.clipPath='inset(0 '+(100-rg.value)+'% 0 0)';bh.style.left=rg.value+'%'});
 onScroll();
 })();
