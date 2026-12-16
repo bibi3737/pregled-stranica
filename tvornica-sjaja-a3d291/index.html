@@ -374,4 +374,37 @@ onScroll();
 })();
 </script>
 <script data-sf-counter>(function(){try{if(location.hash==='#ja')localStorage.setItem('sf_me','1');if(localStorage.getItem('sf_me'))return}catch(e){}var p=location.pathname.replace(/^\/+|\/+$/g,'').replace(/^pregled-stranica\//,'')||'root';new Image().src='https://savoir-faire.hr/v.php?s='+encodeURIComponent(p)+'&t='+Date.now()})();</script>
+<style data-sf-claim>
+.sfc-pill{position:fixed;left:50%;transform:translateX(-50%);bottom:20px;z-index:9998;display:flex;align-items:center;gap:10px;padding:12px 14px 12px 18px;border-radius:999px;border:0;cursor:pointer;background:#F7F7F2;color:#0A0A0F;font:600 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.06);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;transform:translate(-50%,12px)}
+.sfc-pill.show{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.sfc-pill b{background:#0A0A0F;color:#F7F7F2;border-radius:999px;padding:7px 12px;font-weight:700}
+@media(max-width:760px){.sfc-pill{bottom:calc(84px + env(safe-area-inset-bottom));font-size:14px}}
+.sfc-bg{position:fixed;inset:0;z-index:9999;background:rgba(5,5,8,.6);display:none;align-items:flex-end;justify-content:center}
+.sfc-bg.on{display:flex}
+.sfc{width:min(520px,100%);background:#F7F7F2;color:#0A0A0F;border-radius:22px 22px 0 0;padding:26px 22px calc(22px + env(safe-area-inset-bottom));font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;max-height:92vh;overflow:auto}
+@media(min-width:761px){.sfc-bg{align-items:center}.sfc{border-radius:22px}}
+.sfc h3{font:800 26px/1.1 system-ui,-apple-system,sans-serif;margin:0 0 10px;letter-spacing:-.02em}
+.sfc p{margin:0 0 12px;color:#33333a}.sfc ul{margin:0 0 16px;padding-left:20px;color:#33333a}.sfc li{margin:3px 0}
+.sfc .pr{background:#EBEBE4;border-radius:14px;padding:12px 14px;font-size:15px}
+.sfc a.sb{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:10px;padding:15px;border-radius:14px;text-decoration:none;font-weight:700;background:#0A0A0F;color:#F7F7F2}
+.sfc a.sb.g{background:#25D366;color:#06301A}.sfc a.sb.o{background:transparent;color:#0A0A0F;box-shadow:inset 0 0 0 2px #0A0A0F}
+.sfc .x{float:right;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#0A0A0F;margin:-8px -6px 0 0}
+.sfc small{display:block;margin-top:14px;color:#66666e;font-size:13px}
+</style>
+<div data-sf-claim>
+<button class="sfc-pill" type="button" onclick="sfcOpen()">Sviđa vam se? <b>Neka bude vaša →</b></button>
+<div class="sfc-bg" id="sfcBg" onclick="if(event.target===this)sfcClose()"><div class="sfc" role="dialog" aria-modal="true" aria-labelledby="sfcT">
+<button class="x" type="button" aria-label="Zatvori" onclick="sfcClose()">×</button>
+<h3 id="sfcT">Ova stranica može biti vaša.</h3>
+<p>Izradio sam je za Tvornica sjaja od vaših Google recenzija. Prije objave je prilagodim vama:</p>
+<ul><li>vaši tekstovi, fotografije i cjenik</li><li>vaša .hr adresa</li><li>QR kartica za recenzije, naslovna slika za Facebook, cjenik za zid i kratki video</li></ul>
+<p class="pr">349 € + PDV, jednokratno, bez mjesečne pretplate. Hosting je uključen, a .hr domena je za tvrtke besplatna. Prvih pet klijenata plaća 249 € + PDV.</p>
+<a class="sb" href="mailto:info@savoir-faire.hr?subject=%C5%BDelim%20stranicu%3A%20Tvornica%20sjaja&amp;body=Dobar%20dan%2C%20zanima%20me%20stranica%20za%20Tvornica%20sjaja%3A%20https%3A//pregled.savoir-faire.hr/tvornica-sjaja-a3d291/" onclick="sfcT('mail')">Javite mi se e-mailom</a>
+<a class="sb g" href="https://wa.me/385919769857?text=Dobar%20dan%2C%20zanima%20me%20stranica%20za%20Tvornica%20sjaja%3A%20https%3A//pregled.savoir-faire.hr/tvornica-sjaja-a3d291/" target="_blank" rel="noopener" onclick="sfcT('wa')">Poruka na WhatsApp</a>
+<a class="sb o" href="tel:+385919769857" onclick="sfcT('tel')">Nazovite 091 976 9857</a>
+<small>Boris Janev · Savoir Faire j.d.o.o., Zagreb · Bez obveze: ako stranicu ne želite, samo javite i brišem je.</small>
+</div></div></div>
+<script data-sf-claim>(function(){var F="tvornica-sjaja-a3d291";window.sfcT=function(k){try{if(localStorage.getItem('sf_me'))return}catch(e){}new Image().src='https://savoir-faire.hr/v.php?s='+encodeURIComponent(F+'--claim-'+k)+'&t='+Date.now()};
+window.sfcOpen=function(){document.getElementById('sfcBg').classList.add('on');sfcT('open')};window.sfcClose=function(){document.getElementById('sfcBg').classList.remove('on')};
+document.addEventListener('keydown',function(e){if(e.key==='Escape')sfcClose()});var P=document.querySelector('.sfc-pill');function sh(){P.classList.add('show')}addEventListener('scroll',function(){if(scrollY>innerHeight*.8)sh()},{passive:true});setTimeout(sh,12000);})();</script>
 </body></html>
