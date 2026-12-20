@@ -16,6 +16,16 @@ ul.get{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr
 .price{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:stretch}.big{font-size:clamp(54px,9vw,96px);line-height:1}.price .card p{font-size:17px}.note{font-size:30px;color:var(--a);transform:rotate(-1.5deg);display:inline-block;margin-top:14px}
 details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font-weight:600;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}summary::after{content:"+";color:var(--a);font-size:24px;line-height:1}details[open] summary::after{content:"–"}details p{color:var(--muted);margin-top:10px;max-width:760px}
 .who{display:grid;grid-template-columns:1fr 1fr;gap:20px}.who p{color:var(--muted)}.btn{display:inline-flex;margin-top:18px;padding:14px 20px;border-radius:14px;background:var(--a);color:#0A0A0F;font-weight:700;text-decoration:none}
+.duo{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px}.duo .card h3{font-family:"Bricolage Grotesque",sans-serif;font-size:24px;margin-bottom:14px}
+.duo ul{list-style:none;padding:0;margin:0}.duo li{padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative;font-size:17px}.duo li:last-child{border-bottom:0}
+.duo li::before{content:"✓";position:absolute;left:0;top:11px;color:var(--a);font-weight:800}.duo .you li::before{content:"1";width:22px;height:22px;border-radius:50%;background:var(--a);color:#0A0A0F;font-size:13px;display:grid;place-items:center;top:12px}
+.duo li small{display:block;color:var(--muted);font-size:14.5px;margin-top:2px}.calm{margin-top:22px;font-size:clamp(20px,2.4vw,26px);color:var(--ink)}.calm .am{white-space:nowrap}
+@media(max-width:820px){.duo{grid-template-columns:1fr}}
+.story{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:start}.story blockquote{font-size:clamp(19px,2vw,22px);line-height:1.55;color:var(--ink)}.story blockquote p+p{margin-top:14px}
+.story ol{list-style:none;padding:0;margin:0;counter-reset:k}.story li{counter-increment:k;padding:14px 0 14px 44px;border-bottom:1px solid var(--line);position:relative}.story li:last-child{border-bottom:0}
+.story li::before{content:counter(k);position:absolute;left:0;top:12px;width:28px;height:28px;border-radius:50%;background:var(--a);color:#0A0A0F;font-weight:800;display:grid;place-items:center;font-size:14px}
+.story li small{display:block;color:var(--muted);font-size:14.5px;margin-top:2px}
+@media(max-width:820px){.story{grid-template-columns:1fr}}
 footer{padding:36px 0 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 @media(max-width:820px){.steps,.price,.who,ul.get{grid-template-columns:1fr}}
 </style></head><body>
@@ -28,20 +38,46 @@ footer{padding:36px 0 60px;color:var(--muted);font-size:14px;border-top:1px soli
 <div class="card"><span class="num">02</span><b>Kažete što mijenjamo</b><p>Tekstovi, fotografije, cjenik, radno vrijeme. Sve prilagodimo prema vašim uputama.</p></div>
 <div class="card"><span class="num">03</span><b>Stranica ide na vašu adresu</b><p>Na vašu .hr domenu. Do tada je vidi samo onaj tko ima poveznicu.</p></div>
 </div></div></section>
+<section><div class="w"><span class="up">Vi ne morate ništa</span><h2 class="d">Sve radimo mi.<br><span class="am">Vi samo kažete „može”.</span></h2>
+<div class="duo">
+<div class="card you"><h3>Što radite vi</h3><ul>
+<li>Kažete „može”<small>Odgovorite na mail jednom riječju ili nas nazovite. To je sve.</small></li>
+</ul><p style="margin-top:16px;color:var(--muted);font-size:15px">Ako želite, pošaljete i fotografije s mobitela, na WhatsApp ili mailom. Ne morate.</p></div>
+<div class="card"><h3>Što radimo mi</h3><ul>
+<li>Tekstove i fotografije<small>Prilagodimo ih vama. Fotografije možemo uzeti i s vašeg Facebooka ili Instagrama.</small></li>
+<li>.hr domenu<small>Pripremimo sve papire za vašu besplatnu .hr adresu, vi samo potpišete.</small></li>
+<li>Postavljanje i hosting<small>Stranica radi na mobitelu i računalu. Ništa ne instalirate.</small></li>
+<li>QR karticu, cjenik i sliku za Facebook<small>Spremno za ispis i objavu.</small></li>
+<li>Promjene kasnije<small>Treba promijeniti cijenu ili radno vrijeme? Nazovete ili pošaljete poruku, a mi to promijenimo.</small></li>
+</ul></div>
+</div>
+<p class="calm">Ne trebate znati ništa o računalima. <span class="am">Nema programa, lozinki ni održavanja.</span></p>
+</div></section>
 <section><div class="w"><span class="up">Što dobivate</span><h2 class="d">Stranicu i sve oko nje.</h2><ul class="get">
 <li>Web stranica<small>Radi na mobitelu i na računalu.</small></li>
 <li>Hosting<small>Uključen u cijenu.</small></li>
-<li>Pomoć oko .hr domene<small>Tvrtke u Hrvatskoj imaju pravo na jednu besplatnu.</small></li>
+<li>.hr domena<small>Tvrtke imaju pravo na jednu besplatnu. Sve pripremimo, vi samo potpišete.</small></li>
 <li>QR kartica za Google recenzije<small>Spremna za ispis, za pult.</small></li>
 <li>Naslovna slika za Facebook<small>U dizajnu vaše stranice.</small></li>
 <li>Cjenik za zid<small>Format A4, cijene upisujemo prema vašem cjeniku.</small></li>
 <li>Kratki video stranice<small>Za Facebook ili Instagram priču.</small></li>
 </ul></div></section>
+<section><div class="w"><span class="up">Jedan mali korak</span><h2 class="d">Zadovoljan klijent ode.<br><span class="am">A recenzija nikad ne stigne.</span></h2><p style="color:var(--muted);max-width:40em;margin:-12px 0 26px;font-size:18px">Novi klijenti biraju salon po broju recenzija i ocjeni na Googleu. Svaki zadovoljan klijent koji ode bez recenzije je mjesto koje je drugi salon zauzeo umjesto vas.</p>
+<div class="story">
+<div class="card"><blockquote><p>U Da Nangu u Vijetnamu tražio sam salon za masažu i izabrao onaj s najviše recenzija i najboljom ocjenom. Kad sam ušao, ponudili su me vodom i keksima. Nakon masaže opet su me smjestili, donijeli voće i vodu.</p><p>Na kraju mi je djevojka koja tamo radi prišla s QR kodom i pristojno zamolila za recenziju. Tako su došli na prvo mjesto u gradu.</p></blockquote><p style="margin-top:16px;color:var(--muted)">Boris Janev, Savoir Faire</p></div>
+<div class="card"><h3 style="font-family:'Bricolage Grotesque',sans-serif;font-size:24px;margin-bottom:8px">Isto može i vaš salon</h3><ol>
+<li>Lijepo dočekajte klijenta<small>Čaša vode ili kava znače više nego što mislite.</small></li>
+<li>Na kraju pristojno zamolite<small>„Ako ste zadovoljni, bili bismo jako zahvalni na recenziji.”</small></li>
+<li>Pokažite QR karticu s pulta<small>Klijent je skenira mobitelom i odmah piše recenziju. Karticu vam izradimo mi, spremnu za ispis.</small></li>
+</ol></div>
+</div></div></section>
 <section><div class="w"><span class="up">Cijena</span><h2 class="d">Jedna cijena, jednom.</h2><div class="price">
 <div class="card"><div class="d big">349 €<span style="font-size:.32em;color:var(--muted)"> + PDV</span></div><p style="margin-top:14px">Jednokratno. Bez mjesečne pretplate.</p><span class="hand note">pogledati ne košta ništa</span></div>
 <div class="card"><span class="num">Prvih pet klijenata</span><b>249 € + PDV</b><p>Zauzvrat vas molimo za par rečenica o suradnji.</p></div>
 </div></div></section>
 <section><div class="w"><span class="up">Pitanja</span><h2 class="d">Česta pitanja.</h2>
+<details><summary>Moram li znati išta o računalima ili internetu?</summary><p>Ne. Sve tehničko radimo mi: stranicu, domenu, hosting i kasnije promjene. Vi ne instalirate ništa i ne trebate nikakve lozinke. Kad nešto želite promijeniti, samo nas nazovite: 091 976 9857.</p></details>
+<details><summary>Koliko to traje?</summary><p>Stranica je već napravljena, pa ide brzo: nakon vašeg „može” za par dana je na vašoj adresi.</p></details>
 <details><summary>Odakle vam podaci o mojoj tvrtki?</summary><p>Iz javnih izvora: sudskog registra, vašeg Google profila i javno objavljenih recenzija. Ništa što nije javno.</p></details>
 <details><summary>Je li stranica koju ste mi poslali već objavljena?</summary><p>Nije. Nosi oznaku prijedloga, nije prijavljena tražilicama i vidi je samo onaj tko ima poveznicu.</p></details>
 <details><summary>Što ako me ne zanima?</summary><p>Odgovorite „ne” na našu poruku. Više vam se nećemo javiti, a prijedlog stranice brišemo.</p></details>
