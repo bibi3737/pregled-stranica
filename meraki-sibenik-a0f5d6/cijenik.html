@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex, nofollow">
+<title>Cjenik · Meraki Studio, Šibenik (prijedlog stranice)</title><meta name="description" content="Cjenik Meraki Studija u Šibeniku: šišanje, fade, brada, dječje šišanje i dodatne usluge.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400..700&family=Piazzolla:wght@300..500&display=swap" rel="stylesheet">
+<style>
+:root{--lime:#F5F0E6;--lime-2:#EAE3D5;--card:#FCFAF5;--pet:#14414A;--pet-2:#1D545E;--ink:#1B2A2D;--ink-2:#4A5759;--ter:#97492F;--ter-l:#E9B89F;--line:rgba(20,65,74,.2);--line-d:rgba(245,240,230,.24);
+--disp:"Piazzolla",Georgia,serif;--sans:"Mulish",system-ui,-apple-system,"Segoe UI",sans-serif;--pad:clamp(20px,5.5vw,96px);--sec:clamp(80px,9.5vw,150px)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+body{background:var(--lime);color:var(--ink);font:400 17px/1.68 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img,svg{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--disp);font-weight:300;line-height:1.12;letter-spacing:-.022em;color:var(--pet)}
+h2{font-size:clamp(2.1rem,4vw,3.5rem);max-width:18ch;text-wrap:balance}
+.wrap{padding-inline:var(--pad)}.sec{padding-block:var(--sec)}
+.line{display:block;overflow:hidden;padding-top:.16em;margin-top:-.16em;padding-bottom:.14em;margin-bottom:-.06em}.line>span{display:inline-block}
+.lead{color:var(--ink-2);max-width:56ch}.lead+.lead{margin-top:16px}
+.q{font-family:var(--disp);font-weight:400;line-height:1.42;color:var(--pet)}
+.by{display:block;margin-top:10px;font:400 16px/1.45 var(--sans);color:var(--ink-2)}
+:focus-visible{outline:2px solid var(--ter);outline-offset:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:2px;border:1px solid var(--pet);font:700 16px/1.2 var(--sans);cursor:pointer;transition:background .25s,color .25s}
+.btn.g{background:var(--pet);color:var(--lime)}.btn.g:hover{background:var(--pet-2)}
+.btn.o{background:transparent;color:var(--pet)}.btn.o:hover{background:var(--pet);color:var(--lime)}
+.lnk{font-weight:700;color:var(--ter);border-bottom:1px solid currentColor}.lnk:hover{color:var(--pet)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.pv{position:absolute;left:50%;transform:translateX(-50%);top:10px;z-index:60;background:var(--pet);color:var(--lime);font-size:13px;font-weight:600;padding:6px 14px;border-radius:2px;white-space:nowrap}
+
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:60px 26px}
+.logo b{display:block;font:400 1.5rem/1.1 var(--disp);letter-spacing:.01em;color:var(--pet)}.logo small{font-size:15px;color:var(--ink-2)}
+.nav ul{display:flex;gap:30px;list-style:none;padding:0;font-size:16px;font-weight:600}.nav li a:hover{color:var(--ter)}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,72px);padding-left:var(--pad);align-items:stretch}
+.hc{display:flex;flex-direction:column;justify-content:flex-end;padding-block:24px 6px}
+.hc h1{font-size:clamp(2.9rem,5.5vw,5.4rem);line-height:1.04;letter-spacing:-.034em}
+.hc .lead{margin-top:26px}.hp{overflow:hidden}
+.hp img{width:100%;height:clamp(420px,72vh,740px);object-fit:cover;object-position:60% 50%}
+.facts{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 40px;padding-block:24px;border-bottom:1px solid var(--line);font-size:16px}
+.facts div:last-child{display:flex;flex-wrap:wrap;gap:8px 40px}
+.status{display:flex;align-items:center;gap:10px;font-weight:700}.status i{width:9px;height:9px;border-radius:50%;background:#8C8F88;flex:none}.status[data-state=open] i{background:#2B8A5A}
+
+.who{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(36px,7vw,120px);align-items:start}
+.who img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 0}
+.who h2{margin-bottom:28px}.who .q{font-size:clamp(1.35rem,2vw,1.75rem);margin-top:40px}
+
+.barb{background:var(--lime-2)}
+.brow{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,7vw,120px);padding-block:clamp(34px,4vw,58px);border-top:1px solid var(--line)}
+.brow:first-of-type{margin-top:clamp(36px,4vw,60px)}
+.brow h3{font-size:clamp(2.4rem,4.4vw,4rem)}.brow .q{font-size:clamp(1.5rem,2.7vw,2.4rem);line-height:1.28;letter-spacing:-.012em}
+.brow .lead{margin-top:20px}.team-n{max-width:none;padding-top:clamp(28px,3vw,44px);border-top:1px solid var(--line)}
+
+.sg{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:18px clamp(20px,7vw,120px);padding-top:34px;margin-top:clamp(40px,4.5vw,64px);border-top:1px solid var(--pet)}
+.sg h3{font-size:clamp(1.6rem,2.3vw,2.1rem)}
+.sg dl{display:grid;gap:22px}.sg dt{font-weight:700;font-size:18px;color:var(--pet)}.sg dd{margin:2px 0 0;color:var(--ink-2);max-width:60ch}
+.work{display:grid;grid-template-columns:3fr 4fr 3fr;gap:clamp(8px,1.2vw,18px);margin-top:clamp(48px,6vw,84px)}
+.work figure:nth-child(2){grid-row:auto}.work img{width:100%;height:clamp(260px,34vw,520px);object-fit:cover}
+.work figcaption{margin-top:10px;font-size:16px;color:var(--ink-2)}
+
+.pr{background:var(--card);border-block:1px solid var(--line)}
+.pgrid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(36px,7vw,120px);align-items:start}
+.pgrid .lead{margin-top:22px}.pgrid .q{font-size:1.3rem;margin-top:36px}
+.pl h3{font-size:1.45rem;margin:36px 0 6px}.pl h3:first-child{margin-top:0}
+.pl ul{list-style:none;padding:0}.pl li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:13px 0;border-bottom:1px solid var(--line)}
+.pl li b{font-weight:700;color:var(--pet);white-space:nowrap;font-variant-numeric:tabular-nums}
+.src{margin-top:22px;font-size:16px;color:var(--ink-2);max-width:62ch}
+
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:clamp(36px,4vw,56px)}
+.steps h3{font-size:1.6rem;margin-bottom:10px}.steps li{border-top:1px solid var(--pet);padding-top:22px;color:var(--ink-2)}
+.first{margin-top:56px;max-width:46ch}.first .q{font-size:1.4rem}
+
+.rev{background:var(--lime-2)}
+.rate{margin-top:18px;color:var(--ink-2)}.rate b{font:400 1.7rem/1 var(--disp);color:var(--pet);margin-right:6px}
+.rg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,6vw,100px);margin-top:clamp(32px,4vw,56px)}
+.rg figure{border-top:1px solid var(--line);padding-block:28px 34px}.rg .q{font-size:clamp(1.25rem,1.7vw,1.55rem)}
+
+.en{background:var(--pet);color:var(--lime)}.en h2,.en .q{color:var(--lime)}.en .lead,.en .by{color:#CBD8D8}
+.eg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,7vw,120px)}
+.en h2{margin-bottom:24px}.en figure+figure{margin-top:26px;padding-top:26px;border-top:1px solid var(--line-d)}.en .q{font-size:1.3rem}
+.en .btn{border-color:var(--lime);background:var(--lime);color:var(--pet)}.en .btn.o{background:transparent;color:var(--lime)}.en .btn:hover{background:var(--ter-l);color:var(--ink);border-color:var(--ter-l)}
+
+.fq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,7vw,120px)}
+.fq details{border-bottom:1px solid var(--line)}.fq details:first-child{border-top:1px solid var(--line)}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font:400 1.3rem/1.35 var(--disp);color:var(--pet)}
+.fq summary::-webkit-details-marker{display:none}.fq summary::after{content:"+";color:var(--ter);font-size:1.6rem;line-height:1}.fq details[open] summary::after{content:"–"}
+.fq details p{padding-bottom:24px;color:var(--ink-2);max-width:60ch}
+
+.vg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,88px);align-items:stretch}
+.hours{list-style:none;padding:0;margin-top:28px;border-top:1px solid var(--line)}.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.hours li.today{font-weight:700;color:var(--ter)}
+.vg .lead{margin-top:22px}.map{position:relative;min-height:480px;background:#E4DDCD;overflow:hidden}
+.map svg,.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.map iframe{filter:grayscale(.55) sepia(.1)}
+.ask{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,88px);margin-top:var(--sec);padding-top:clamp(44px,5vw,72px);border-top:1px solid var(--line)}
+.ask .lead{margin-top:20px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}form label{display:grid;gap:6px;font-weight:700;font-size:16px;color:var(--pet)}form .f{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:52px;padding:12px 14px;border:1px solid #7F8F8F;border-radius:2px;background:var(--card);color:var(--ink);font:400 17px/1.4 var(--sans)}textarea{min-height:120px;resize:vertical}
+
+footer{background:var(--pet);color:var(--lime);padding-block:clamp(56px,6vw,88px) 32px}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:32px}.fg strong{font:300 clamp(1.9rem,3vw,2.7rem)/1.15 var(--disp)}
+.fg h3{font:700 16px/1.4 var(--sans);letter-spacing:0;color:var(--ter-l);margin-bottom:8px}.fg p{font-size:16px;color:#D5DFDE;overflow-wrap:anywhere}.fg a{border-bottom:1px solid var(--line-d)}
+.foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line-d);font-size:16px;color:#CBD8D8}
+.bar{display:none}
+@media (max-width:900px){
+ .nav{padding-block:58px 14px;flex-wrap:wrap;gap:10px}.nav ul{width:100%;gap:22px;overflow-x:auto;white-space:nowrap;padding-block:6px;scrollbar-width:none}.nav ul::-webkit-scrollbar{display:none}
+ .hero{grid-template-columns:1fr;padding-left:0;gap:26px}.hc{padding:14px var(--pad) 0}
+ .hc h1{font-size:clamp(2.8rem,13.4vw,4rem)}.hp img{height:auto;aspect-ratio:4/3;object-position:70% 50%}
+ .facts{display:grid}.cta .btn{flex:1 1 auto;padding-inline:18px;white-space:nowrap}
+ .who,.brow,.sg,.pgrid,.eg,.fq,.vg,.ask{grid-template-columns:1fr}
+ .who img{max-width:460px}.who>img{order:2}
+ .work{grid-template-columns:1fr 1fr}.work figure:nth-child(2){grid-column:1/-1;order:-1}.work img{height:250px}
+ .steps,.rg{grid-template-columns:1fr}.map{min-height:360px}form{grid-template-columns:1fr}
+ .fg{grid-template-columns:1fr 1fr}.fg>div:first-child,.fg>div:last-child{grid-column:1/-1}footer{padding-bottom:110px}
+ .bar{display:flex;gap:8px;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:70}
+ .bar a{flex:1;box-shadow:0 10px 26px -12px rgba(20,65,74,.7)}.bar a:first-child{border-color:#5E8890}.bar a+a{background:var(--card);color:var(--pet)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body>
+<div class="pv" role="note">Prijedlog stranice · nije objavljeno</div>
+<header class="wrap"><nav class="nav" aria-label="Glavna navigacija"><a class="logo" href="./"><b>Meraki Studio</b><small>Šibenik</small></a><ul><li><a href="./#o-nama">O nama</a></li><li><a href="./#usluge">Usluge</a></li><li><a href="cijenik.html" aria-current="page">Cjenik</a></li><li><a href="./#termin">Termin</a></li><li><a href="./#gdje">Gdje smo</a></li></ul></nav></header>
+<main class="wrap" style="padding-block:clamp(40px,6vw,90px) var(--sec)"><div class="pgrid"><div><h1 style="font-size:clamp(2.8rem,5.5vw,5rem)">Cjenik</h1><p class="lead">Sve usluge salona na jednom mjestu. Kad uzmete šišanje i bradu zajedno, platite 3&nbsp;€ manje nego odvojeno.</p><p class="lead">Klinci do 8 godina i umirovljenici imaju svoju cijenu: 10&nbsp;€. Možete platiti i karticom.</p><div class="cta"><a class="btn g" href="https://zoyya.com/hr/meraki-studio" target="_blank" rel="noopener">Rezervirajte termin</a><a class="btn o" href="./">Natrag na početnu</a></div></div>
+<div class="pl"><h3>Šišanje</h3><ul>
+<li><span>Klasično šišanje</span><b>15 €</b></li><li><span>Fade šišanje</span><b>18 €</b></li><li><span>Brijanje glave na jednu dužinu</span><b>12 €</b></li><li><span>Dječje šišanje, do 8 godina</span><b>10 €</b></li><li><span>Šišanje za umirovljenike</span><b>10 €</b></li></ul>
+<h3>Brada</h3><ul>
+<li><span>Uređivanje brade britvom</span><b>14 €</b></li><li><span>Brijanje brade na 0</span><b>8 €</b></li></ul>
+<h3>Šišanje i brada zajedno</h3><ul>
+<li><span>Klasično šišanje i uređivanje brade</span><b>26 €</b></li><li><span>Fade šišanje i uređivanje brade</span><b>29 €</b></li></ul>
+<h3>Dodatne usluge</h3><ul>
+<li><span>Dizajn</span><b>6 €</b></li><li><span>Pranje kose</span><b>5 €</b></li><li><span>Uređivanje obrva britvom</span><b>5 €</b></li><li><span>Masaža glave</span><b>na upit</b></li></ul>
+<h3>Premium paket</h3><ul>
+<li><span>Family Treatment: šišanje, brada, obrve, pranje kose, masaža glave i topli ručnik</span><b>na upit</b></li></ul>
+<p class="src">Cijene su pročitane 31. 12. 2026. na rezervacijskoj stranici salona (Zoyya). „Na upit” znači da ondje cijena nije istaknuta.</p></div></div></main>
+<footer class="wrap"><div class="fg">
+ <div><strong>Meraki Studio</strong></div>
+ <div><h3>Adresa</h3><p>Ulica Stjepana Radića 69<br>22000 Šibenik</p></div>
+ <div><h3>Pratite nas</h3><p><a href="https://www.instagram.com/meraki.studio_sibenik/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/p/Meraki-Studio-%C5%A0ibenik-61593868464382/" target="_blank" rel="noopener">Facebook</a><br><a href="https://zoyya.com/hr/meraki-studio" target="_blank" rel="noopener">Zoyya</a></p></div>
+ <div><h3>Tvrtka</h3><p>Meraki studio j.d.o.o.<br>OIB 54702361151<br><a href="tel:+385953525920">095 352 5920</a><br><a href="mailto:merakistudio.sibenik@gmail.com">merakistudio.sibenik@gmail.com</a></p></div>
+</div><p class="foot">Prijedlog stranice, izrađen iz javnih recenzija i objava salona. Fotografije: Instagram salona. Nije objavljeno.</p></footer>
+
+<nav class="bar" aria-label="Brze radnje"><a class="btn g" href="https://zoyya.com/hr/meraki-studio" target="_blank" rel="noopener">Rezervirajte</a><a class="btn" href="tel:+385953525920">Nazovite</a></nav>
+<script data-sf-counter>(function(){try{if(location.hash==='#ja')localStorage.setItem('sf_me','1');if(localStorage.getItem('sf_me'))return}catch(e){}var p=location.pathname.replace(/^\/+|\/+$/g,'').replace(/^pregled-stranica\//,'')||'root';new Image().src='https://savoir-faire.hr/v.php?s='+encodeURIComponent(p)+'&t='+Date.now()})();</script>
+</body></html>
