@@ -63,13 +63,15 @@ details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px so
 .find{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,6vw,100px);align-items:start}.find address{font-style:normal;margin-top:22px}.find address a{font-weight:600}.find p{margin-top:16px;max-width:52ch}
 .mapa{width:100%;height:auto;margin-top:26px;background:var(--panel);border-radius:6px}
 .find iframe{width:100%;height:380px;border:0;border-radius:6px;background:var(--panel);margin-top:22px}.find figure img{width:100%;height:auto;border-radius:6px}
-.upit{background:var(--slate);color:#E6ECEA}.upit h2{color:var(--bg)}.upit .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,100px)}.upit .lead{color:#D5DEDD;margin-top:18px}.upit .tel{display:inline-block;margin-top:22px;font:400 clamp(1.8rem,3vw,2.5rem)/1.2 var(--disp);color:var(--sage-l);text-decoration:none}
+.upit{background:var(--slate);color:#E6ECEA}.upit h2{color:var(--bg)}.upit .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,100px)}.upit .lead{color:#D5DEDD;margin-top:18px}.upit .tel{display:block;width:fit-content;margin-top:22px;font:400 clamp(1.8rem,3vw,2.5rem)/1.2 var(--disp);color:var(--sage-l);text-decoration:none}
 form{display:grid;gap:24px}fieldset{border:0;padding:0}legend,.f span{display:block;font-weight:600;margin-bottom:10px;padding:0}
 .chips{display:flex;flex-wrap:wrap;gap:9px}.chips label{position:relative}.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.chips span{display:flex;align-items:center;min-height:46px;padding:3px 18px 0;border:1px solid rgba(191,216,201,.5);border-radius:23px;font-weight:500}.chips input:checked+span{background:var(--sage-l);color:var(--slate);border-color:var(--sage-l)}.chips input:focus-visible+span{outline:2px solid #fff;outline-offset:3px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.f input,.f textarea{width:100%;min-height:52px;padding:12px 14px;border:1px solid rgba(191,216,201,.5);border-radius:6px;background:rgba(255,255,255,.06);color:#fff;font:400 18px/1.4 var(--sans);color-scheme:dark}.f textarea{min-height:92px;resize:vertical}
 .hint{color:#F4D7A6;font-weight:600}.hint:empty{display:none}.send{display:flex;flex-wrap:wrap;gap:12px}.send .btn{background:var(--sage-l);border-color:var(--sage-l);color:var(--slate)}.send .btn.o{background:transparent;color:var(--sage-l)}.fine{font-size:16px;color:#D5DEDD}
 footer.end{padding-block:46px 56px}.end .wrap{display:flex;flex-wrap:wrap;gap:18px 60px;justify-content:space-between}.end p{font-size:16px;color:var(--ink2);max-width:62ch}
+.upit [data-status][data-state=open]::before{background:var(--sage-l)}
 .bar{display:none}
+@media(min-width:861px){.find{align-items:stretch}.desno{display:flex;flex-direction:column}.find .desno iframe{flex:1 1 0;min-height:300px;height:auto}.usl li.bez p{grid-column:2/4}}
 @media(max-width:1000px){.nav{flex-wrap:wrap;gap:10px 24px}.nav nav{width:100%;min-width:0}.nav ul{overflow-x:auto;white-space:nowrap;gap:26px;scrollbar-width:none;margin-right:calc(var(--pad)*-1)}.nav ul::-webkit-scrollbar{display:none}.nav li{flex:none}.nav li a{display:inline-flex;min-height:44px;align-items:center}.nav>.btn{display:none}
 .hero{grid-template-columns:minmax(0,1.9fr) minmax(0,1fr)}.hero h1{font-size:clamp(2.9rem,7.4vw,4.6rem)}}
 @media(max-width:860px){.salon,.head,.nokti,.faq,.find,.upit .in,.rv,.kor{grid-template-columns:minmax(0,1fr)}.usl li{grid-template-columns:minmax(0,1fr)}}
@@ -107,31 +109,32 @@ footer.end{padding-block:46px 56px}.end .wrap{display:flex;flex-wrap:wrap;gap:18
 <section class="sec usl" id="usluge" aria-labelledby="h-u"><div class="wrap">
 <div class="head"><h2 id="h-u">Usluge</h2><p class="lead">Sedam usluga za stopala i nokte. Ako niste sigurni koju trebate, nazovite i opišite nam o čemu se radi.</p></div>
 <ul>
-<li><h3>Medicinska pedikura</h3><p>Stoji u punom imenu naše tvrtke i na ulaznim vratima salona. Navedite je kad dogovarate termin i recite ako imate urastao nokat.</p><div><span class="qq">„Krasi je iznimna profesionalnost, ljubaznost, a ponajviše stručnost.”</span><small>Silvija D. o medicinskoj pedikuri, prije 2 godine</small></div></li>
-<li><h3>Klasična pedikura</h3><p>Uz medicinsku radimo i klasičnu pedikuru. Pri dogovoru recite koju od njih želite, a ako niste sigurni, pitajte nas.</p><div><span class="qq">„pedikura je bila jako ugodna i opuštajuća”</span><small>Tomislava C., prije 2 godine</small></div></li>
-<li><h3>Estetska pedikura</h3><p>U ponudi je i estetska pedikura. Ako uz nju želite i trajni lak, recite to odmah, da dogovorimo oboje.</p><div><span class="qq">„redovito idem na uređivanje stopala i noktiju i više sam nego zadovoljna”</span><small>Zrinka S., prije 2 godine</small></div></li>
-<li><h3>Špange za urasle nokte</h3><p>Postavljamo specijalne špange za urasle nokte. Klijenti ih u recenzijama zovu i kopče. Više o tome je <a href="#nokti">u dijelu o uraslim noktima</a>.</p><div><span class="qq">„Vrlo uspješno BS kopčama riješila moje urasle nokte.”</span><small>Narcisa H., prije 2 godine</small></div></li>
-<li><h3>Parafinska kupka</h3><p>Tretman parafinom za stopala. Spomenite ga pri dogovoru, da za njega predvidimo vrijeme.</p><div><span class="qq">„parafinski tretman pravo čudo, stopala nježna i glatka”</span><small>Jasminka C., prije 9 mjeseci</small></div></li>
-<li><h3>Spa za stopala</h3><p>Spa za stopala je posebna usluga u našoj ponudi. Recite nam pri dogovoru da je želite.</p><div><span class="qq">„Prostor je ugodan i atmosfera je opuštajuća.”</span><small>Tanja H. o salonu, prije 2 godine</small></div></li>
-<li><h3>Trajni lak</h3><p>Trajni lak možete dogovoriti u istom pozivu kao i pedikuru. Dovoljno je reći da želite oboje.</p><div><span class="qq">„Pedikura i trajni lak su izvrsni”</span><small>Andrijana R., prije 4 mjeseca</small></div></li>
+<li><h3>Medicinska pedikura</h3><p>Stoji u punom imenu naše tvrtke i na ulaznim vratima salona. Navedite je kad dogovarate termin i recite ako imate urastao nokat.</p><div><span class="qq">„Apsolutno svaka preporuka na medicinsku pedikuru … Krasi je iznimna profesionalnost, ljubaznost, a ponajviše stručnost.”</span><small>Silvija D., prije 2 godine</small></div></li>
+<li class="bez"><h3>Klasična pedikura</h3><p>Uz medicinsku radimo i klasičnu pedikuru. Pri dogovoru recite koju od njih želite, a ako niste sigurni, pitajte nas.</p></li>
+<li class="bez"><h3>Estetska pedikura</h3><p>U ponudi je i estetska pedikura, uz medicinsku i klasičnu. Navedite je kad dogovarate termin.</p></li>
+<li class="bez"><h3>Špange za urasle nokte</h3><p>Postavljamo specijalne špange za urasle nokte. Klijenti ih u recenzijama zovu i kopče. Što su o njima napisali, pročitajte <a href="#nokti">u dijelu o uraslim noktima</a>.</p></li>
+<li><h3>Parafinska kupka</h3><p>Tretman parafinom za stopala. Spomenite ga pri dogovoru.</p><div><span class="qq">„Odlična pedikura, a parafinski tretman pravo čudo, stopala nježna i glatka. Preporuka svakom”</span><small>Jasminka C., prije 9 mjeseci</small></div></li>
+<li class="bez"><h3>Spa za stopala</h3><p>U ponudi je i spa za stopala. Recite nam pri dogovoru ako ga želite.</p></li>
+<li><h3>Trajni lak</h3><p>Ako uz pedikuru želite i trajni lak, recite to pri dogovoru.</p><div><span class="qq">„Pedikura i trajni lak su izvrsni”</span><small>Andrijana R., prije 4 mjeseca</small></div></li>
 </ul>
-<p class="cij"><b>Cijene.</b> Cijenu za svoju uslugu pitajte kad nazovete, prije nego što potvrdite termin. Ivana K. je u recenziji prije 2 godine napisala: „Cijene pristupačne.” Plaćanje je gotovinom.</p>
+<p class="cij"><b>Cijene.</b> Za cijenu nas nazovite. Plaćanje je gotovinom.</p>
 </div></section>
 
 <section class="sec wrap nokti" id="nokti" aria-labelledby="h-n"><div>
 <h2 id="h-n">Urasli nokti, riječima klijenata</h2>
-<p class="lead">Šest klijenata u recenzijama na Googleu spominje urasle nokte. Izdvojili smo četiri, s datumom.</p>
-<p class="note">To su osobna iskustva, a ne obećanje rezultata. Ako vas muči urastao nokat, recite to odmah kad zovete, da dogovorimo odgovarajući termin.</p>
+<p class="lead">Šest klijenata u recenzijama na Googleu spominje urasle nokte. Izdvojili smo pet citata, uz vrijeme kad su napisani.</p>
+<p class="note">To su osobna iskustva, a ne obećanje rezultata. Ako vas muči urastao nokat, recite to kad zovete.</p>
 <div class="cta"><a class="btn o" href="tel:+385953776887">Nazovite za termin</a></div>
 </div><ul class="qs" data-rv>
-<li><p>„ovo je najbolje mjesto za bezbolno rješavanje uraslih noktiju”</p><small>Andrijana R., prije 4 mjeseca</small></li>
-<li><p>„Iznimno pedantna i stručna u svom poslu”</p><small>Klaudija Š., o kopčama za urasle nokte, prije godinu dana</small></li>
-<li><p>„koristi škarice za nokte koje su mi pomogle s uraslim noktima”</p><small>Jura Z., prije godinu dana</small></li>
-<li><p>„Odlična, pedantna i predana pedikerka.”</p><small>Narcisa H., o kopčama za urasle nokte, prije 2 godine</small></li>
+<li><p>„ovo je najbolje mjesto za bezbolno rješavanje uraslih noktiju … Moj problem uraslih noktiju rješava s puno strpljenja i pažnje.”</p><small>Andrijana R., prije 4 mjeseca</small></li>
+<li><p>„njezine kopče za urasle nokte! Iznimno pedantna i stručna u svom poslu”</p><small>Klaudija Š., prije godinu dana</small></li>
+<li><p>„medicinska pedikura odlicna, imala problem sa uraslim noktom koji je spasen i sve vraceno u normalu, preporuka svakome tko treba pomoc za navedeno. U ponudi su i drugi tretmani.”</p><small>Draženka Š., prije godinu dana</small></li>
+<li><p>„Lijepo uređen prostor s ugodnom atmosferom, koristi škarice za nokte koje su mi pomogle s uraslim noktima”</p><small>Jura Z., prije godinu dana</small></li>
+<li><p>„Vrlo uspješno BS kopčama riješila moje urasle nokte.”</p><small>Narcisa H., prije 2 godine</small></li>
 </ul></section>
 
 <section class="sec tjedan" id="termini" aria-labelledby="h-t"><div class="wrap">
-<div class="head"><h2 id="h-t">Ujutro ili poslijepodne? Ovisi o danu.</h2><p class="lead">Tri dana u tjednu radimo prije podne, a tri poslijepodne i navečer. Tako se nađe termin i za one koji rade do četiri.</p></div>
+<div class="head"><h2 id="h-t">Ujutro ili poslijepodne? Ovisi o danu.</h2><p class="lead">Tri dana u tjednu radimo ujutro i rano poslijepodne, a tri poslijepodne i navečer. Ponedjeljkom, srijedom i četvrtkom radimo do 20 sati.</p></div>
 <div class="axis" aria-hidden="true"><span></span><div><span>8 h</span><span>20 h</span></div><span></span></div>
 <div data-hours>
 <div class="dan" data-d="1"><b><span class="l">Ponedjeljak</span><span class="s">Pon</span></b><div class="tr"><i style="left:41.67%;right:0"></i></div><span>13 – 20 h</span></div>
@@ -141,7 +144,7 @@ footer.end{padding-block:46px 56px}.end .wrap{display:flex;flex-wrap:wrap;gap:18
 <div class="dan" data-d="5"><b><span class="l">Petak</span><span class="s">Pet</span></b><div class="tr"><i class="j" style="left:4.17%;right:45.83%"></i></div><span>8:30 – 14:30</span></div>
 <div class="dan" data-d="6"><b><span class="l">Subota</span><span class="s">Sub</span></b><div class="tr"><i class="j" style="left:8.33%;right:50%"></i></div><span>9 – 14 h</span></div>
 </div>
-<p class="key"><span class="j">prije podne</span><span>poslijepodne i navečer</span></p>
+<p class="key"><span class="j">ujutro i rano poslijepodne</span><span>poslijepodne i navečer</span></p>
 <p style="margin-top:14px">Nedjeljom je zatvoreno. Praznikom nazovite prije dolaska.</p>
 <ol class="kor"><li><h3>Javite se</h3><p>Nazovite <a href="tel:+385953776887">095 377 6887</a> ili pošaljite upit s ove stranice. Recite koju uslugu želite.</p></li><li><h3>Dogovorimo dan i sat</h3><p>Birate između jutarnjih i poslijepodnevnih dana. Termin vrijedi kad vam ga potvrdimo.</p></li><li><h3>Dođite u Leskovarovu 7</h3><p>Parkirati možete na lokaciji ili besplatno na ulici. Ponesite gotovinu.</p></li></ol>
 </div></section>
@@ -149,25 +152,29 @@ footer.end{padding-block:46px 56px}.end .wrap{display:flex;flex-wrap:wrap;gap:18
 <section class="sec wrap" id="recenzije" aria-labelledby="h-r">
 <div class="head"><h2 id="h-r">5,0 na Googleu iz 33 recenzije</h2><p class="lead">Sve 33 ocjene su petice. Ovo su riječi klijenata, doslovno prenesene, uz vrijeme kad su napisane.</p></div>
 <ul class="rv">
-<li><p>„ovaj salon je zakon!”</p><small>Natalija R., prije 2 tjedna</small></li>
-<li><p>„Izuzetna profesionalnost.”</p><small>Marijan T., prije godinu dana</small></li>
-<li><p>„Idem jednom mjesečno”</p><small>Ivana K., prije 2 godine</small></li>
-<li><p>„Nema čekanja, a atmosfera u salonu ugodna”</p><small>Karolina H., prije godinu dana</small></li>
+<li><p>„ovaj salon je zakon!Nećete požaliti!”</p><small>Natalija R., prije 2 tjedna</small></li>
+<li><p>„Prostor jako lijepo uređen i ugodan. Cijene pristupačne. Idem jednom mjesečno, a stopa su mi savršena!”</p><small>Ivana K., prije 2 godine</small></li>
+<li><p>„redovito idem na uređivanje stopala i noktiju i više sam nego zadovoljna. Lijepo uređeni salon, ugodna atmosfera.”</p><small>Zrinka S., prije 2 godine</small></li>
+<li><p>„Usluga je veoma profesionalna. Prostor je ugodan i atmosfera je opuštajuća.”</p><small>Tanja H., prije 2 godine</small></li>
+<li><p>„Izuzetna profesionalnost. Točnost naruđbe..Ma sve pohvale.. Parking osigurani..”</p><small>Marijan T., prije godinu dana</small></li>
+<li><p>„Gospođa je susretljiva,pedantna, profesionalna i učinkovita,za svaku pohvalu i preporuku”</p><small>Stanka K., prije godinu dana</small></li>
 <li><p>„Jako zadovoljna sa kvalitetom usluge, strpljiva, pažljiva i profesionalna, za svaku preporuku”</p><small>Janja L., prije 2 godine</small></li>
+<li><p>„Strucno odrađen posao ,cijene vrlo pristupacne sve pohvale i preporuka za salon Glimpse”</p><small>Roberta B., prije 2 godine</small></li>
+<li><p>„Nema čekanja, a atmosfera u salonu ugodna”</p><small>Karolina H., prije godinu dana</small></li>
+<li><p>„pedikura je bila jako ugodna i opuštajuća”</p><small>Tomislava C., prije 2 godine</small></li>
 <li><p>„Stručno odrađen posao uz ugodno društvo.”</p><small>Melanie C., prije 2 godine</small></li>
 <li><p>„Lijepo uređen prostor, opuštajuća atmosfera”</p><small>Roberta P., prije 2 godine</small></li>
-<li><p>„Iskrene preporuke za Glimpse svima!”</p><small>Iva S., prije 2 godine</small></li>
 </ul>
 <p class="nasa">Na recenzije odgovaramo. Nataliji smo napisali: „Hvala na pohvali, to nam puno znači”. Ako ste već bili kod nas, <a href="https://search.google.com/local/writereview?placeid=ChIJY7dEYACraEcRdPHApqziGro" target="_blank" rel="noopener">ostavite svoju recenziju na Googleu</a>.</p>
 </section>
 
 <section class="sec usl" id="pitanja" aria-labelledby="h-q"><div class="wrap faq"><div><h2 id="h-q">Prije nego što dođete</h2><p class="lead" style="margin-top:18px">Kratki odgovori o terminu, plaćanju, parkiranju i dolasku.</p></div><div>
-<details open><summary>Moram li se naručiti?</summary><p>Da. Termin je obavezan, pa se javite prije dolaska. Najbrže je pozivom na 095 377 6887.</p></details>
+<details open><summary>Moram li se naručiti?</summary><p>Da. Termin je obavezan, pa se javite prije dolaska. Najbrže je pozivom na 095&nbsp;377&nbsp;6887.</p></details>
 <details><summary>Mogu li platiti karticom?</summary><p>Ne. Primamo samo gotovinu, pa je ponesite sa sobom.</p></details>
 <details><summary>Radite li navečer i subotom?</summary><p>Da. Ponedjeljkom, srijedom i četvrtkom radimo do 20 sati, a subotom od 9 do 14. Utorkom i petkom radimo od 8:30 do 14:30.</p></details>
 <details><summary>Gdje mogu parkirati?</summary><p>Parkiralište je na lokaciji, a na ulici se parkira besplatno.</p></details>
-<details><summary>Je li salon pristupačan osobama u kolicima?</summary><p>Prostor za sjedenje pristupačan je osobama u invalidskim kolicima. Ako dolazite u kolicima, javite nam to pri dogovoru termina.</p></details>
-<details><summary>Jesu li špange i kopče isto?</summary><p>Mi kažemo špange, a klijenti u recenzijama pišu kopče. Kad zovete, recite kako god vam je lakše, znat ćemo da je riječ o uraslom noktu.</p></details>
+<details><summary>Je li salon pristupačan osobama u kolicima?</summary><p>Prostor za sjedenje pristupačan je osobama u invalidskim kolicima. Za ulaz nas pitajte prije dolaska.</p></details>
+<details><summary>Jesu li špange i kopče isto?</summary><p>U našoj ponudi pišu špange, a klijenti u recenzijama spominju kopče za urasle nokte.</p></details>
 <details><summary>Jeste li i dalje u Krležinoj?</summary><p>Ne. Salon je 2020. bio u Ulici Miroslava Krleže, a danas smo u Ulici Janka Leskovara 7.</p></details>
 </div></div></section>
 
@@ -176,21 +183,22 @@ footer.end{padding-block:46px 56px}.end .wrap{display:flex;flex-wrap:wrap;gap:18
 <address><b>Glimpse, medicinska pedikura</b><br>Ulica Janka Leskovara 7, 42000 Varaždin<br><a href="tel:+385953776887">095 377 6887</a><br><a href="mailto:glimpse.tretmani@gmail.com">glimpse.tretmani@gmail.com</a></address>
 <p>Ulica Janka Leskovara izlazi na Ulicu Mihovila Pavleka Miškine. Tražite bijelu zgradu sa sivim prugama i kućnim brojem 7. Na vratima piše Glimpse.</p>
 <svg class="mapa" viewBox="-330 -270 640 480" role="img" aria-label="Nacrtana karta: Ulica Janka Leskovara između Podravske, Međimurske i Ulice Mihovila Pavleka Miškine"><g fill="none" stroke="#FDFDFB" stroke-linecap="round" stroke-linejoin="round"><path d="M4 -281L53 -214 143 -116 217 -47 354 81" stroke-width="24"/><path d="M-4 -285L-122 -180 -231 -116 -315 -64 -373 -30" stroke-width="20"/><path d="M-411 -4L-252 24 -123 56 -25 86 -68 103 -211 155 -285 180M-25 86L70 124 137 133 205 153 340 191" stroke-width="15"/><path d="M-315 -64L-252 24 -234 63 -208 164 -187 245" stroke-width="18"/><path d="M-122 -180L-68 -89 -37 -37 6 -8 22 1M-68 -89L53 -160M-37 -37L-79 27" stroke-width="11"/></g><path d="M59 -76L47 -52 22 1 -13 74 -25 86" fill="none" stroke="#4C6F5E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><g font-family="Mada,sans-serif" font-size="25" fill="#3C4A54"><text transform="translate(106 -190) rotate(43)">Podravska</text><text transform="translate(-304 -94) rotate(-31)">Međimurska</text><text transform="translate(-208 68) rotate(14)">M. P. Miškine</text><text x="44" y="22" fill="#345444" font-weight="600">Janka Leskovara</text></g><circle cx="5" cy="4" r="12" fill="#2D3E4B"/><circle cx="5" cy="4" r="4.5" fill="#F7F7F4"/><text x="-12" y="11" text-anchor="end" font-family="Poly,serif" font-size="27" fill="#2D3E4B">Glimpse</text></svg>
-</div><div><figure data-rv><img src="foto/zgrada.jpg" width="1100" height="830" alt="Bijela zgrada sa sivim prugama i balkonima u Ulici Janka Leskovara 7"><figcaption>Zgrada u Leskovarovoj 7. Fotografija salona s Google profila, studeni 2024.</figcaption></figure>
+<div class="cta" style="margin-top:22px"><a class="btn o" href="https://www.google.com/maps/dir/?api=1&amp;destination=46.310785,16.3497175" target="_blank" rel="noopener">Otvorite upute na karti</a></div>
+</div><div class="desno"><figure data-rv><img src="foto/zgrada.jpg" width="1100" height="830" alt="Bijela zgrada sa sivim prugama i balkonima u Ulici Janka Leskovara 7"><figcaption>Zgrada u Leskovarovoj 7. Fotografija salona s Google profila, studeni 2024.</figcaption></figure>
 <iframe title="Google karta: Ulica Janka Leskovara 7, Varaždin" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Glimpse+jdoo,+Medicinska+pedikura+i+usluge,+Ul.+Janka+Leskovara+7,+Vara%C5%BEdin&amp;hl=hr&amp;z=16&amp;output=embed"></iframe>
-<div class="cta" style="margin-top:18px"><a class="btn o" href="https://www.google.com/maps/dir/?api=1&amp;destination=46.310785,16.3497175" target="_blank" rel="noopener">Otvorite upute na karti</a></div></div></div></section>
+</div></div></section>
 
 <section class="sec upit" id="upit" aria-labelledby="h-f"><div class="wrap in"><div><h2 id="h-f">Dogovorite termin</h2><p class="lead">Najbrže je nazvati. Ako vam je lakše pisati, ispunite upit i otvorit će vam se gotova poruka za nas.</p><a class="tel" href="tel:+385953776887">095 377 6887</a><p style="margin-top:14px" data-status data-state="closed"><span data-status-text>Radimo od ponedjeljka do subote</span></p></div>
 <form id="obrazac" novalidate>
 <fieldset><legend>Koju uslugu želite?</legend><div class="chips"><label><input type="radio" name="usluga" value="Medicinska pedikura"><span>Medicinska pedikura</span></label><label><input type="radio" name="usluga" value="Klasična pedikura"><span>Klasična pedikura</span></label><label><input type="radio" name="usluga" value="Estetska pedikura"><span>Estetska pedikura</span></label><label><input type="radio" name="usluga" value="Urastao nokat / špange"><span>Urastao nokat / špange</span></label><label><input type="radio" name="usluga" value="Parafinska kupka"><span>Parafinska kupka</span></label><label><input type="radio" name="usluga" value="Spa za stopala"><span>Spa za stopala</span></label><label><input type="radio" name="usluga" value="Trajni lak"><span>Trajni lak</span></label></div></fieldset>
-<div class="two"><label class="f"><span>Vaše ime</span><input type="text" name="ime" autocomplete="name"></label><label class="f"><span>Željeni dan</span><input type="date" name="dan"></label></div>
+<div class="two"><label class="f"><span>Vaše ime</span><input type="text" name="ime" autocomplete="name"></label><label class="f"><span>Željeni dan (nije obavezno)</span><input type="date" name="dan"></label></div>
 <label class="f"><span>Napomena (nije obavezno)</span><textarea name="nap"></textarea></label>
 <p class="hint" data-hint role="alert"></p>
 <div class="send"><button class="btn" type="submit" value="sms">Pošaljite SMS-om</button><button class="btn o" type="submit" value="wa">Pošaljite WhatsAppom</button></div>
 <p class="fine">Poruka se otvara na vašem mobitelu i ide izravno salonu. Stranica ne sprema vaše podatke.</p>
 </form></div></section>
 </main>
-<footer class="end"><div class="wrap"><div class="logo"><b>Glimpse</b><small>medicinska pedikura</small></div><p>GLIMPSE j.d.o.o., Ulica Frana Supila 3B, 42000 Varaždin · OIB 35053522505<br>Salon: Ulica Janka Leskovara 7, 42000 Varaždin</p><p>Ocjena, recenzije i radno vrijeme pročitani su s Google profila salona 1. siječnja 2027. Crteži su ilustracije.</p></div></footer>
+<footer class="end"><div class="wrap"><div class="logo"><b>Glimpse</b><small>medicinska pedikura</small></div><p>GLIMPSE j.d.o.o., Ulica Frana Supila 3B, 42000 Varaždin · OIB 35053522505<br>Salon: Ulica Janka Leskovara 7, 42000 Varaždin</p><p>Ocjena i recenzije: Google profil, 1. siječnja 2027. Radno vrijeme: Google profil i natpis na ulaznim vratima (fotografija iz studenoga 2024.). Crteži su ilustracije.</p></div></footer>
 <div class="bar away"><a class="btn" href="tel:+385953776887">Nazovite</a><a class="btn o" href="#upit">Upit za termin</a></div>
 <script>/*!
  * GSAP 3.13.0
@@ -268,26 +276,26 @@ addEventListener('load',()=>ScrollTrigger.refresh());
 @media(min-width:761px){.sfc-bg{align-items:center}.sfc{border-radius:22px}}
 .sfc h3{font:800 26px/1.1 system-ui,-apple-system,sans-serif;margin:0 0 10px;letter-spacing:-.02em}
 .sfc p{margin:0 0 12px;color:#33333a}.sfc ul{margin:0 0 16px;padding-left:20px;color:#33333a}.sfc li{margin:3px 0;display:list-item;list-style:disc}
-.sfc .pr{background:#EBEBE4;border-radius:14px;padding:12px 14px;font-size:15px}
-.sfc a.sb{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:10px;padding:15px;border-radius:14px;text-decoration:none;font-weight:700;background:#0A0A0F;color:#F7F7F2}
-.sfc a.sb.g{background:#25D366;color:#06301A}.sfc a.sb.o{background:transparent;color:#0A0A0F;box-shadow:inset 0 0 0 2px #0A0A0F}
-.sfc .x{float:right;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#0A0A0F;margin:-8px -6px 0 0}
+.sfc .sfc-pr{display:block;background:#EBEBE4;border-radius:14px;padding:12px 14px;font-size:15px}
+.sfc a.sfc-sb{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:10px;padding:15px;border-radius:14px;text-decoration:none;font-weight:700;background:#0A0A0F;color:#F7F7F2}
+.sfc a.sfc-sb.sfc-g{background:#25D366;color:#06301A}.sfc a.sfc-sb.sfc-o{background:transparent;color:#0A0A0F;box-shadow:inset 0 0 0 2px #0A0A0F}
+.sfc .sfc-x{float:right;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#0A0A0F;margin:-8px -6px 0 0}
 .sfc small{display:block;margin-top:14px;color:#66666e;font-size:13px}
 </style>
 <div data-sf-claim>
 <button class="sfc-pill" type="button" onclick="sfcOpen()">Sviđa vam se? <b>Neka bude vaša →</b></button>
 <div class="sfc-bg" id="sfcBg" onclick="if(event.target===this)sfcClose()"><div class="sfc" role="dialog" aria-modal="true" aria-labelledby="sfcT">
-<button class="x" type="button" aria-label="Zatvori" onclick="sfcClose()">×</button>
+<button class="sfc-x" type="button" aria-label="Zatvori" onclick="sfcClose()">×</button>
 <h3 id="sfcT">Ova stranica može biti vaša.</h3>
-<p>Izradio sam je baš za vas, od vaših Google recenzija. <b>Vi ne morate ništa raditi, sve radim ja:</b></p>
+<p>Izradio sam je baš za vas, od vaših recenzija. <b>Vi ne morate ništa raditi, sve radim ja:</b></p>
 <ul><li>prilagodim tekstove, fotografije i cjenik</li><li>pripremim papire za vašu besplatnu .hr adresu, vi samo potpišete</li><li>postavim stranicu, bez programa i lozinki za vas</li><li>kasnije promjene: samo nazovete ili pošaljete poruku</li></ul>
 <p>Dovoljno je reći „može”.</p>
-<p class="pr">Izrada je 349 € + PDV, jednom. Plaćate tek kad je stranica na vašoj adresi i kad ste zadovoljni. Prva godina je uključena, a od druge godine održavanje je 99 € + PDV godišnje: hosting i sve izmjene koje zatrebate, bez mjesečne pretplate. Domena .hr je za tvrtke besplatna. Za prvih pet klijenata cijena je 249 € + PDV: ostala su još samo dva mjesta.</p>
+<p class="sfc-pr">Izrada je 349 € + PDV, jednom. Plaćate tek kad je stranica na vašoj adresi i kad ste zadovoljni. Prva godina je uključena, a od druge godine održavanje je 99 € + PDV godišnje: hosting i sve izmjene koje zatrebate, bez mjesečne pretplate. Domena .hr je za tvrtke besplatna. Za prvih pet klijenata cijena je 249 € + PDV: ostala su još samo dva mjesta.</p>
 <p style="font-size:14.5px">Koliko vrijedi jedan klijent koji vas danas ne nađe? <a href="https://pregled.savoir-faire.hr/#racun" target="_blank" rel="noopener" style="color:inherit;font-weight:700;text-decoration:underline">Izračunajte za svoj posao</a></p>
-<a class="sb g" href="https://wa.me/385919769857?text=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EGlimpse%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/glimpse-pedikura-dd0335/" target="_blank" rel="noopener" onclick="sfcT('wa')">Poruka na WhatsApp</a>
-<a class="sb" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info@savoir-faire.hr&amp;su=%C5%BDelim%20stranicu%3A%20Glimpse&amp;body=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EGlimpse%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/glimpse-pedikura-dd0335/" target="_blank" rel="noopener" onclick="sfcT('gmail')">Javite mi se preko Gmaila</a>
-<a class="sb o" href="mailto:info@savoir-faire.hr?subject=%C5%BDelim%20stranicu%3A%20Glimpse&amp;body=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EGlimpse%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/glimpse-pedikura-dd0335/" onclick="sfcT('mail')">Druga e-pošta</a>
-<a class="sb o" href="tel:+385919769857" onclick="sfcT('tel')">Nazovite 091 976 9857</a>
+<a class="sfc-sb sfc-g" href="https://wa.me/385919769857?text=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EGlimpse%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/glimpse-pedikura-dd0335/" target="_blank" rel="noopener" onclick="sfcT('wa')">Poruka na WhatsApp</a>
+<a class="sfc-sb" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info@savoir-faire.hr&amp;su=%C5%BDelim%20stranicu%3A%20Glimpse&amp;body=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EGlimpse%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/glimpse-pedikura-dd0335/" target="_blank" rel="noopener" onclick="sfcT('gmail')">Javite mi se preko Gmaila</a>
+<a class="sfc-sb sfc-o" href="mailto:info@savoir-faire.hr?subject=%C5%BDelim%20stranicu%3A%20Glimpse&amp;body=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EGlimpse%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/glimpse-pedikura-dd0335/" onclick="sfcT('mail')">Druga e-pošta</a>
+<a class="sfc-sb sfc-o" href="tel:+385919769857" onclick="sfcT('tel')">Nazovite 091 976 9857</a>
 <small>Boris Janev · Savoir Faire j.d.o.o., Zagreb · Bez obveze: ako stranicu ne želite, samo javite i brišem je.</small>
 </div></div></div>
 <script data-sf-claim>(function(){var F="glimpse-pedikura-dd0335";window.sfcT=function(k){try{if(localStorage.getItem('sf_me'))return}catch(e){}new Image().src='https://savoir-faire.hr/v.php?s='+encodeURIComponent(F+'--claim-'+k)+'&t='+Date.now()};

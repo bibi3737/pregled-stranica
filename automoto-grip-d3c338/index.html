@@ -589,26 +589,26 @@ footer{border-top:1px solid var(--line);padding-top:clamp(40px,5vw,64px)}
 @media(min-width:761px){.sfc-bg{align-items:center}.sfc{border-radius:22px}}
 .sfc h3{font:800 26px/1.1 system-ui,-apple-system,sans-serif;margin:0 0 10px;letter-spacing:-.02em}
 .sfc p{margin:0 0 12px;color:#33333a}.sfc ul{margin:0 0 16px;padding-left:20px;color:#33333a}.sfc li{margin:3px 0;display:list-item;list-style:disc}
-.sfc .pr{background:#EBEBE4;border-radius:14px;padding:12px 14px;font-size:15px}
-.sfc a.sb{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:10px;padding:15px;border-radius:14px;text-decoration:none;font-weight:700;background:#0A0A0F;color:#F7F7F2}
-.sfc a.sb.g{background:#25D366;color:#06301A}.sfc a.sb.o{background:transparent;color:#0A0A0F;box-shadow:inset 0 0 0 2px #0A0A0F}
-.sfc .x{float:right;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#0A0A0F;margin:-8px -6px 0 0}
+.sfc .sfc-pr{display:block;background:#EBEBE4;border-radius:14px;padding:12px 14px;font-size:15px}
+.sfc a.sfc-sb{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:10px;padding:15px;border-radius:14px;text-decoration:none;font-weight:700;background:#0A0A0F;color:#F7F7F2}
+.sfc a.sfc-sb.sfc-g{background:#25D366;color:#06301A}.sfc a.sfc-sb.sfc-o{background:transparent;color:#0A0A0F;box-shadow:inset 0 0 0 2px #0A0A0F}
+.sfc .sfc-x{float:right;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#0A0A0F;margin:-8px -6px 0 0}
 .sfc small{display:block;margin-top:14px;color:#66666e;font-size:13px}
 </style>
 <div data-sf-claim>
 <button class="sfc-pill" type="button" onclick="sfcOpen()">Sviđa vam se? <b>Neka bude vaša →</b></button>
 <div class="sfc-bg" id="sfcBg" onclick="if(event.target===this)sfcClose()"><div class="sfc" role="dialog" aria-modal="true" aria-labelledby="sfcT">
-<button class="x" type="button" aria-label="Zatvori" onclick="sfcClose()">×</button>
+<button class="sfc-x" type="button" aria-label="Zatvori" onclick="sfcClose()">×</button>
 <h3 id="sfcT">Ova stranica može biti vaša.</h3>
-<p>Izradio sam je baš za vas, od vaših Google recenzija. <b>Vi ne morate ništa raditi, sve radim ja:</b></p>
+<p>Izradio sam je baš za vas, od vaših recenzija. <b>Vi ne morate ništa raditi, sve radim ja:</b></p>
 <ul><li>prilagodim tekstove, fotografije i cjenik</li><li>pripremim papire za vašu besplatnu .hr adresu, vi samo potpišete</li><li>postavim stranicu, bez programa i lozinki za vas</li><li>kasnije promjene: samo nazovete ili pošaljete poruku</li></ul>
 <p>Dovoljno je reći „može”.</p>
-<p class="pr">Izrada je 349 € + PDV, jednom. Plaćate tek kad je stranica na vašoj adresi i kad ste zadovoljni. Prva godina je uključena, a od druge godine održavanje je 99 € + PDV godišnje: hosting i sve izmjene koje zatrebate, bez mjesečne pretplate. Domena .hr je za tvrtke besplatna. Za prvih pet klijenata cijena je 249 € + PDV: ostala su još samo dva mjesta.</p>
+<p class="sfc-pr">Izrada je 349 € + PDV, jednom. Plaćate tek kad je stranica na vašoj adresi i kad ste zadovoljni. Prva godina je uključena, a od druge godine održavanje je 99 € + PDV godišnje: hosting i sve izmjene koje zatrebate, bez mjesečne pretplate. Domena .hr je za tvrtke besplatna. Za prvih pet klijenata cijena je 249 € + PDV: ostala su još samo dva mjesta.</p>
 <p style="font-size:14.5px">Koliko vrijedi jedan klijent koji vas danas ne nađe? <a href="https://pregled.savoir-faire.hr/#racun" target="_blank" rel="noopener" style="color:inherit;font-weight:700;text-decoration:underline">Izračunajte za svoj posao</a></p>
-<a class="sb g" href="https://wa.me/385919769857?text=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EAutoMoto%20GRIP%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/automoto-grip-d3c338/" target="_blank" rel="noopener" onclick="sfcT('wa')">Poruka na WhatsApp</a>
-<a class="sb" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info@savoir-faire.hr&amp;su=%C5%BDelim%20stranicu%3A%20AutoMoto%20GRIP&amp;body=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EAutoMoto%20GRIP%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/automoto-grip-d3c338/" target="_blank" rel="noopener" onclick="sfcT('gmail')">Javite mi se preko Gmaila</a>
-<a class="sb o" href="mailto:info@savoir-faire.hr?subject=%C5%BDelim%20stranicu%3A%20AutoMoto%20GRIP&amp;body=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EAutoMoto%20GRIP%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/automoto-grip-d3c338/" onclick="sfcT('mail')">Druga e-pošta</a>
-<a class="sb o" href="tel:+385919769857" onclick="sfcT('tel')">Nazovite 091 976 9857</a>
+<a class="sfc-sb sfc-g" href="https://wa.me/385919769857?text=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EAutoMoto%20GRIP%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/automoto-grip-d3c338/" target="_blank" rel="noopener" onclick="sfcT('wa')">Poruka na WhatsApp</a>
+<a class="sfc-sb" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=info@savoir-faire.hr&amp;su=%C5%BDelim%20stranicu%3A%20AutoMoto%20GRIP&amp;body=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EAutoMoto%20GRIP%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/automoto-grip-d3c338/" target="_blank" rel="noopener" onclick="sfcT('gmail')">Javite mi se preko Gmaila</a>
+<a class="sfc-sb sfc-o" href="mailto:info@savoir-faire.hr?subject=%C5%BDelim%20stranicu%3A%20AutoMoto%20GRIP&amp;body=Dobar%20dan%2C%20zanima%20me%20stranica%20%E2%80%9EAutoMoto%20GRIP%E2%80%9D%3A%20https%3A//pregled.savoir-faire.hr/automoto-grip-d3c338/" onclick="sfcT('mail')">Druga e-pošta</a>
+<a class="sfc-sb sfc-o" href="tel:+385919769857" onclick="sfcT('tel')">Nazovite 091 976 9857</a>
 <small>Boris Janev · Savoir Faire j.d.o.o., Zagreb · Bez obveze: ako stranicu ne želite, samo javite i brišem je.</small>
 </div></div></div>
 <script data-sf-claim>(function(){var F="automoto-grip-d3c338";window.sfcT=function(k){try{if(localStorage.getItem('sf_me'))return}catch(e){}new Image().src='https://savoir-faire.hr/v.php?s='+encodeURIComponent(F+'--claim-'+k)+'&t='+Date.now()};
